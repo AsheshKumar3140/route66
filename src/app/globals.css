@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --charcoal: #14110f;
+  --charcoal-2: #1c1814;
+  --paper: #e8dfd0;
+  --mustard: #d4a017;
+  --tomato: #b83a2a;
+  --metal: #8a847a;
+  --ink: #f2ebe0;
+}
+
+@theme inline {
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-2: var(--charcoal-2);
+  --color-paper: var(--paper);
+  --color-mustard: var(--mustard);
+  --color-tomato: var(--tomato);
+  --color-metal: var(--metal);
+  --color-ink: var(--ink);
+  --font-display: var(--font-bebas), Impact, "Arial Narrow", sans-serif;
+  --font-body: var(--font-plex), "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--charcoal);
+  color: var(--ink);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--mustard);
+  color: var(--charcoal);
+}
+
+/* No position here: it would override Tailwind's fixed/absolute utilities.
+   Elements using .grain must establish their own positioning context. */
+.grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* --fit must match COMPACT_FIT in HeroDeconstruct.tsx. It scales offsets and
+   size together, so the burger keeps its proportions on small screens. */
+.layer-stage {
+  --fit: 0.66;
+}
+
+@media (min-width: 1024px) {
+  .layer-stage {
+    --fit: 1;
+  }
+}
+
+/* Hidden by default so the photograph is unmistakably the only burger on screen
+   at rest; the anatomy beat reveals these when it takes over. --sy/--ss carry
+   each layer's resting pose so the stack is aligned before GSAP runs. */
+.layer-piece {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(calc(var(--sy) * var(--fit) * 1px))
+    scale(calc(var(--ss) * var(--fit)));
+}
+
+/* Opening pose for the assembled photo, driven by the POSE constant so the
+   first paint already matches what GSAP is about to animate from. */
+.hero-whole {
+  transform: translateY(calc(var(--py) * var(--fit) * 1px)) rotate(var(--pr))
+    scale(calc(var(--ps) * var(--fit)));
+}
+
+.paper-slat {
+  background: linear-gradient(180deg, #f0e6d4 0%, #e2d5bc 100%);
+  color: #1a1510;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset,
+    0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.steam-puff {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 0;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 999px;
+  background: rgba(232, 223, 208, 0.35);
+  animation: rise 1.4s ease-out infinite;
+}
+
+.steam-puff.delay {
+  animation-delay: 0.35s;
+  left: 40%;
+}
+
+.steam-puff.delay2 {
+  animation-delay: 0.7s;
+  left: 62%;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-48px) scale(1.4);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .steam-puff {
+    animation: none;
+    opacity: 0.4;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

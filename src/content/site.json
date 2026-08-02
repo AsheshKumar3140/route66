@@ -1,0 +1,204 @@
+{
+  "site": {
+    "name": "ROUTE66",
+    "tagline": "Route to your cravings.",
+    "announcement": null,
+    "loadingText": "Firing up the grill…"
+  },
+  "hero": {
+    "signTitle": "ROUTE66",
+    "signSubtitle": "Smash burgers · Fries · Shakes",
+    "ctaLabel": "See what’s on the board",
+    "ctaHref": "#menu"
+  },
+  "menu": [
+    {
+      "id": "classic-66",
+      "name": "Classic 66",
+      "price": 450,
+      "currency": "Rs",
+      "desc": "Branded bun, smash patty, house cheese sauce.",
+      "tag": null,
+      "featured": true
+    },
+    {
+      "id": "double-trouble",
+      "name": "Double Trouble",
+      "price": 690,
+      "currency": "Rs",
+      "desc": "Twin smash, double cheese. One Route 66.",
+      "tag": null,
+      "featured": true
+    },
+    {
+      "id": "oklahoma",
+      "name": "Oklahoma",
+      "price": 520,
+      "currency": "Rs",
+      "desc": "Smash + soft grilled onions.",
+      "tag": null,
+      "featured": true
+    },
+    {
+      "id": "chili-cheese",
+      "name": "Chili Cheese",
+      "price": 580,
+      "currency": "Rs",
+      "desc": "Chili, cheddar melt, jalapeño kick.",
+      "tag": null,
+      "featured": true
+    },
+    {
+      "id": "loaded-fries",
+      "name": "Loaded Fries",
+      "price": 550,
+      "currency": "Rs",
+      "desc": "Cheese melt, olives, jalapeños, house drizzle.",
+      "tag": "Hit",
+      "featured": true
+    },
+    {
+      "id": "phantom-balls",
+      "name": "Phantom Balls",
+      "price": 480,
+      "currency": "Rs",
+      "desc": "Crispy outside, hot inside. Three to a plate.",
+      "tag": null,
+      "featured": false
+    },
+    {
+      "id": "quesadillas",
+      "name": "Quesadillas",
+      "price": 520,
+      "currency": "Rs",
+      "desc": "Grilled triangles, white drizzle, house dips.",
+      "tag": null,
+      "featured": false
+    },
+    {
+      "id": "nexus-steak",
+      "name": "Nexus Steak",
+      "price": 890,
+      "currency": "Rs",
+      "desc": "Sizzler plate, cream sauce, grilled veg.",
+      "tag": null,
+      "featured": false
+    },
+    {
+      "id": "fries",
+      "name": "Fries",
+      "price": 250,
+      "currency": "Rs",
+      "desc": "Salted, hot from the fryer.",
+      "tag": null,
+      "featured": false
+    },
+    {
+      "id": "midnight-shake",
+      "name": "Midnight Shake",
+      "price": 320,
+      "currency": "Rs",
+      "desc": "Thick. Cold. Stall-style.",
+      "tag": null,
+      "featured": false
+    }
+  ],
+  "payments": ["Cash", "UPI", "Cards", "Wallets"],
+  "hours": [
+    {
+      "days": "Mon–Sun",
+      "open": "17:00",
+      "close": "01:00"
+    }
+  ],
+  "location": {
+    "label": "Freddy’s — The Food Street",
+    "address": "Malir Cant, Freddy’s — The Food Street, Karachi",
+    "mapsUrl": "https://maps.google.com/?q=Freddy%27s+The+Food+Street+Malir+Cantt"
+  },
+  "contact": {
+    "phone": "+92 306 0824683",
+    "whatsapp": "+923060824683",
+    "instagram": "@eatatroute66"
+  },
+  "story": {
+    "heading": "Fuel your hunger",
+    "body": "We’re the glowing 66 shield at Freddy’s Food Street — smash burgers with the brand burned into the bun, loaded fries that don’t hold back, and a counter built like a midnight pit stop. Route to your cravings."
+  },
+  "layers": [
+    {
+      "id": "top-bun",
+      "image": "/images/layer-top-bun.png",
+      "name": "Branded 66 bun",
+      "note": "Glossy brioche, our shield seared straight into it."
+    },
+    {
+      "id": "sauce",
+      "image": "/images/layer-sauce.png",
+      "name": "House cheese sauce",
+      "note": "Poured on thick. It's meant to run down your hand."
+    },
+    {
+      "id": "cheese-top",
+      "image": "/images/layer-cheese.png",
+      "name": "Melted cheese",
+      "note": "Laid on hot. No cold corners."
+    },
+    {
+      "id": "patty-top",
+      "image": "/images/layer-patty.png",
+      "name": "Beef patty",
+      "note": "Coarse ground, charred hard on the grill."
+    },
+    {
+      "id": "cheese-bottom",
+      "image": "/images/layer-cheese.png",
+      "name": "Second cheese",
+      "note": "Because one slice is never the answer."
+    },
+    {
+      "id": "patty-bottom",
+      "image": "/images/layer-patty.png",
+      "name": "Second patty",
+      "note": "Double beef. That's the whole point."
+    },
+    {
+      "id": "greens",
+      "image": "/images/layer-greens.png",
+      "name": "Crisp lettuce",
+      "note": "Fresh and cold, right under the heat."
+    },
+    {
+      "id": "bottom-bun",
+      "image": "/images/layer-bottom-bun.png",
+      "name": "Bottom bun",
+      "note": "The hold. Soft enough, strong enough."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/gallery-storefront.jpg",
+      "alt": "Route66 glowing shield sign at Freddy’s Food Street"
+    },
+    {
+      "src": "/images/gallery-tenders.jpg",
+      "alt": "Chicken tenders and loaded fries on Route66 branded paper"
+    },
+    {
+      "src": "/images/gallery-quesadillas.jpg",
+      "alt": "Grilled quesadilla triangles with house dips"
+    },
+    {
+      "src": "/images/gallery-steak-plate.jpg",
+      "alt": "Sizzler steak plate with croissant sandwich and fries"
+    },
+    {
+      "src": "/images/gallery-loaded-fries.jpg",
+      "alt": "Loaded fries in foil on Route66 grease paper"
+    },
+    {
+      "src": "/images/gallery-phantom-balls.jpg",
+      "alt": "Phantom Balls with dip on Route66 branded paper"
+    }
+  ]
+}
